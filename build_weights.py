@@ -14,7 +14,7 @@ SOURCES = {
     "serifTC": ("NotoSerifTC-Variable.ttf", "https://github.com/google/fonts/raw/main/ofl/notoseriftc/NotoSerifTC%5Bwght%5D.ttf"),
 }
 # weight -> (label, g stem left x, g hook inner y)
-WEIGHTS = {400: ("Regular", 462, -150), 500: ("Medium", 445, -140), 700: ("Bold", 405, -115)}
+WEIGHTS = {400: ("Regular", 462, -150), 500: ("Medium", 445, -140), 600: ("Semibold", 425, -132), 700: ("Bold", 405, -115)}
 
 def source(key):
     fn, url = SOURCES[key]
