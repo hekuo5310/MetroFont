@@ -1,9 +1,16 @@
-# MetroSong
+# MetroSong / MetroSans / Metro
 
-港铁站牌风格宋体：繁体 MetroSong TC + 简体 MetroSong SC，中字重（Medium）。
+港铁站牌风格字体：宋体 MetroSong（繁 TC + 简 SC，中字重）、人文无衬线
+MetroSans（繁 TC + 简 SC，Semibold，英文复刻 Myriad Pro 风格，g 为单层），
+以及三合一的 **Metro.ttf**——中文宋体（简繁合一）+ 英文 MetroSans，
+一个文件装好就是港铁站牌的完整搭配。
 
-A Hong Kong MTR signage-style Song typeface pair: MetroSong TC (Traditional
-Chinese) and MetroSong SC (Simplified Chinese), Medium weight.
+Hong Kong MTR signage-style fonts: MetroSong (Song, TC + SC, Medium),
+MetroSans (humanist sans, TC + SC, Semibold, Myriad Pro-style Latin with
+single-story g), and the all-in-one **Metro.ttf** merging MetroSong Chinese
+(SC + TC-only characters) with MetroSans Latin.
+
+![Metro 样张 Sample](samples/metro-sample.png)
 
 ![样张 Sample](samples/sample-noto.png)
 
@@ -11,13 +18,12 @@ Chinese) and MetroSong SC (Simplified Chinese), Medium weight.
 
 MetroSong 基于思源宋体（Noto Serif TC / Noto Serif SC）实例化 wght=600
 并改名，是其衍生字体。设计搭配参考港铁现行指示系统：中文华康俪中宋
-（俪中宋）+ 英文 Myriad Pro Semibold 的风格组合；英文搭配推荐开源的
-Source Sans 3 SemiBold。
+（俪中宋）+ 英文 Myriad Pro Semibold 的风格组合；英文搭配用同仓库的 MetroSans Semibold。
 
 MetroSong is a derivative of Noto Serif TC / Noto Serif SC (Source Han
 Serif), instantiated at weight 600 and renamed. The pairing follows the
 style of Hong Kong MTR signage (DF LiSong Medium + Myriad Pro Semibold);
-Source Sans 3 SemiBold is the recommended open-source Latin companion.
+MetroSans Semibold in this repo is the Latin companion.
 
 ## 使用 / Usage
 
