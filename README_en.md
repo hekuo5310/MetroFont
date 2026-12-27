@@ -23,13 +23,15 @@ Latin into one file; shared SC/TC codepoints use the SC form.
 
 ## Download
 
-The [v1.0.0 Release](https://github.com/hekuo5310/MetroSong/releases/tag/v1.0.0)
-contains all five TTFs, or take them directly from `fonts/`.
+The [v1.0.0 Release](https://github.com/hekuo5310/MetroFont/releases/tag/v1.0.0)
+contains all TTFs, Metro WOFF2 in four weights, Metro.ttc (four-weight collection) and a full ZIP, or take them directly from `fonts/`.
 
 ## Usage
 
-- **Metro.ttf is the recommended all-in-one**: Song Chinese plus humanist
-  Latin, SC and TC both covered. CSS: `font-family: "Metro", serif;`
+- **Install the four Metro weights** (Regular/Medium/Semibold/Bold, or the
+  single Metro.ttc): Song Chinese plus humanist Latin, SC and TC covered,
+  selected automatically by font-weight. CSS: `font-family: "Metro", serif;`
+- For the web, use the Metro WOFF2 files under `fonts/woff2/`.
 - Separate fonts: MetroSong TC/SC for Chinese, MetroSans TC/SC for Latin;
   do not mix SC and TC, out-of-charset characters render as tofu boxes.
 
@@ -57,7 +59,8 @@ pip install fonttools skia-pathops
 python3 build.py            # MetroSong TC/SC
 python3 build_metrosans.py  # MetroSans TC/SC
 python3 redraw_g.py         # single-story g
-python3 merge_metro.py      # merge Metro.ttf
+python3 merge_metro.py      # merge Metro.ttf (Semibold)
+python3 build_weights.py    # Regular/Medium/Bold weights
 ```
 
 The scripts download the Noto Serif / Noto Sans TC/SC variable fonts,

@@ -23,12 +23,14 @@ MetroSans 英文/数字/标点整合为一个文件；简繁共用码位的字�
 ## 下载
 
 [Release](https://github.com/hekuo5310/MetroFont/releases/)
-含全部五个 TTF，或直接取 `fonts/` 下文件。
+含全部 TTF、Metro 四字重 WOFF2、Metro.ttc（四字重合集）与全套 ZIP，或直接取 `fonts/` 下文件。
 
 ## 使用
 
-- **推荐装 Metro.ttf 一个就够**：中文宋体 + 英文无衬线自动搭配，
-  简繁都能打。CSS：`font-family: "Metro", serif;`
+- **推荐装 Metro 四个字重**（Regular/Medium/Semibold/Bold，或 Metro.ttc
+  一个文件）：中文宋体 + 英文无衬线自动搭配，简繁都能打，系统按
+  font-weight 自动选字重。CSS：`font-family: "Metro", serif;`
+- 网页用 `fonts/woff2/` 下 Metro 四字重 WOFF2。
 - 分开用：繁体 **MetroSong TC** / 简体 **MetroSong SC**，英文
   **MetroSans TC/SC**；简繁不要混用，字集外会出现方框（tofu）。
 
@@ -53,7 +55,8 @@ pip install fonttools skia-pathops
 python3 build.py            # MetroSong TC/SC
 python3 build_metrosans.py  # MetroSans TC/SC
 python3 redraw_g.py         # 单层 g
-python3 merge_metro.py      # 整合 Metro.ttf
+python3 merge_metro.py      # 整合 Metro.ttf（Semibold）
+python3 build_weights.py    # Regular/Medium/Bold 全字重
 ```
 
 脚本从 google/fonts 下载 Noto Serif / Noto Sans TC/SC 可变字体，
