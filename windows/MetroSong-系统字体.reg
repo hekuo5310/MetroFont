@@ -1,0 +1,11 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\FontSubstitutes]
+"Microsoft YaHei"="MetroSong SC"
+"Microsoft YaHei UI"="MetroSong SC"
+"SimSun"="MetroSong SC"
+"NSimSun"="MetroSong SC"
+"Microsoft JhengHei"="MetroSong TC"
+"Microsoft JhengHei UI"="MetroSong TC"
+"PMingLiU"="MetroSong TC"
+"MingLiU"="MetroSong TC"
