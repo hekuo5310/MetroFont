@@ -22,7 +22,7 @@ MetroSans 英文/数字/标点整合为一个文件；简繁共用码位的字�
 
 ## 下载
 
-[v1.0.0 Release](https://github.com/hekuo5310/MetroSong/releases/tag/v1.0.0)
+[Release](https://github.com/hekuo5310/MetroSong/releases/)
 含全部五个 TTF，或直接取 `fonts/` 下文件。
 
 ## 使用
