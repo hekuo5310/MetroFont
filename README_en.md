@@ -1,9 +1,9 @@
-# MetroSong / MetroSans / Metro
+# MetroFont
 
 [中文](README.md) | [English](README_en.md)
 
 Hong Kong MTR signage-style fonts: MetroSong (Song, TC + SC, Medium),
-MetroSans (humanist sans, TC + SC, Semibold, Myriad Pro-style Latin with
+MetroSans (humanist sans, TC + SC, Myriad Pro-style Latin with
 single-story g), and the all-in-one **Metro.ttf** merging MetroSong Chinese
 (SC + TC-only characters) with MetroSans Latin — one file for the complete
 MTR signage pairing.
@@ -23,7 +23,7 @@ Latin into one file; shared SC/TC codepoints use the SC form.
 
 ## Download
 
-The [v1.0.0 Release](https://github.com/hekuo5310/MetroFont/releases/tag/v1.0.0)
+[Release](https://github.com/hekuo5310/MetroFont/releases/)
 contains all TTFs, Metro WOFF2 in four weights, Metro.ttc (four-weight collection) and a full ZIP, or take them directly from `fonts/`.
 
 ## Usage
